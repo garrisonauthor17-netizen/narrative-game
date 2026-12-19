@@ -1,0 +1,16 @@
+{
+  "name": "narrative-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《生存还是毁灭》——数据驱动的心理惊悚文字冒险 MVP",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build-data.mjs",
+    "check": "node scripts/build-data.mjs --check",
+    "test": "node scripts/build-data.mjs --check && node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

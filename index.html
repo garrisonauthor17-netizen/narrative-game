@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="description" content="《生存还是毁灭》——数据驱动的心理惊悚文字冒险游戏 MVP。">
+  <title>生存还是毁灭 · SURVIVE / OR / DESTROY</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-fear-level="calm" data-social-low="false">
+  <div class="fx" aria-hidden="true">
+    <div class="fx-grain"></div>
+    <div class="fx-vignette"></div>
+  </div>
+
+  <div id="app">
+    <header id="topbar" class="topbar" hidden></header>
+    <main id="main">
+      <section id="title-screen" class="screen title-screen" aria-label="标题画面"></section>
+      <section id="game-screen" class="screen game-screen" hidden aria-label="游戏正文"></section>
+      <section id="ending-screen" class="screen ending-screen" hidden aria-label="结局"></section>
+    </main>
+  </div>
+
+  <div id="wall-overlay" class="overlay overlay-wall" hidden></div>
+  <div id="drawer-overlay" class="overlay overlay-drawer" hidden></div>
+  <div id="modal-overlay" class="overlay overlay-modal" hidden></div>
+  <div id="toast-stack" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div class="noscript">这个文字游戏需要启用 JavaScript 才能运行。请允许 JavaScript 后刷新页面。</div>
+  </noscript>
+
+  <script src="data/story.js"></script>
+  <script src="src/engine.js"></script>
+  <script src="src/sound.js"></script>
+  <script src="src/ui.js"></script>
+</body>
+</html>
